@@ -1,0 +1,29 @@
+body{
+    text-align:center;
+}
+#box1 , #box2 , #box3 , #box4 , #box5{
+    height:100px;
+    width:200px;
+    display:inline-block;
+    border:2px solid black;
+   
+}
+#box2{
+    height:px ;
+}
+#box3{
+    height:px;
+}
+
+#container{
+    width:600px;
+    height:600px;
+    border:solid black;
+    margin-left:440px;
+    display:flex;
+    flex-direction:row;
+    justify-content:flex-start;
+    /* flex-wrap:wrap; */
+    align-items:center;
+    align-content:center; 
+}

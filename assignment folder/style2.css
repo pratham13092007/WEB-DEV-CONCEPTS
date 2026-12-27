@@ -1,0 +1,18 @@
+.container{
+    height: 50px;
+    width: 900px;
+    background-color: rgb(246, 180, 191);
+    border-radius: 10px;
+    border: 3px solid rgb(124, 203, 190);
+    display: flex;
+    justify-content: flex-start;
+    align-content:center ;
+}
+
+.option{
+    height: 50px;
+    width: 80px;
+    font-size: 24px ;
+    margin-left: 5px;
+    line-height: 50px;
+}

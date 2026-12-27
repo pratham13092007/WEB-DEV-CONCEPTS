@@ -1,0 +1,170 @@
+
+*{                        /*  styling to all */         
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family: 'poppins' , 'sans-serif';  
+}
+body{
+    background-color:#1f2424;
+}
+a{
+    color:aliceblue;
+    text-decoration: none;
+}
+
+
+.navbar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:100%;
+    padding:25px 10% ;
+    display:flex;         /* to align element in a row */
+    align-items:center;
+    justify-content:space-between;
+    z-index:100;
+    visibility:hidden;
+    opacity:0;            /* for smooth appearance */
+    animation:show-content 1.5s linear forwards;     /* to apply animation to the element in the navbar */
+    animation-delay:1.2s;
+}
+@keyframes show-content{          
+    100%{
+        visibility:visible;
+        opacity:1;
+    }
+}
+.navbar.logo{
+    font-size:20px;
+    font-weight:700;
+    text-shadow:170rem;
+}
+.navbar ul{
+    display:flex;      /* display nav link in a row */
+}
+.navbar ul li{
+    list-style:none;
+    margin-left:35px;
+}
+.navbar ul li a{
+    font-size: 20px;
+    font-weight: 500;
+    transition-duration:0.5s;
+}
+.navbar ul li:hover a{
+    color:rgb(173, 99, 9)
+}
+
+
+.home{                                     /* styling for home page */
+    display:flex;
+    align-items: center;
+    height:100vh;
+    gap:40px;
+    padding:60px 9% 0;
+    color:aliceblue;
+    visibility:hidden;
+    opacity:0;            /* for smooth appearance */
+    animation:show-content 1.5s linear forwards;
+    animation-delay:1.7s;
+}
+.home-info h1{
+    font-size:50px;
+}
+.home-info h2{
+    font-size:32px;
+    margin-top:-10px;
+}
+.home-info p{
+    font-size: 16px;
+    margin:10px 0 25px;
+}
+.home .bttn{
+    display:flex;
+    align-items: center;
+    margin-top:50px;
+}
+.btn{
+    display:inline-block;
+    padding:10px 30px;
+    background-color: rgb(54, 231, 92);
+    border-radius: 40px;
+    border:2px solid #7cf03d;
+    box-shadow: 0 0 10px #7cf03d ;
+    font-size:16px;
+    color:black;
+    font-weight:600;
+    transition:.5s;
+}
+.btn:hover{
+    background: transparent;    /* transparent backgroung while we hover */
+    color:#7cf03d;
+    box-shadow: none;
+}
+.home-info .bttn .social{        /* for social media handles */
+    margin-left:20px;
+}
+.home-info .bttn .social a{
+    display:inline-flex;
+    padding:8px;
+    border:2px solid #f0b73d;
+    border-radius:50%;
+    font-size:20px;
+    color:#ac5677;
+    margin: 0 8px;
+    transition:0.5s;
+
+}
+.home-info .bttn .social a:hover{
+    color:black;
+    box-shadow: 0 0 10px #5debdf;
+    background:transparent;
+}
+
+
+.imageh .img-box{                        /* for image styling */
+    max-width:400px;
+    height:400px;
+    background: #ea690d;
+    border-radius:50%;
+    overflow:hidden;
+    margin-left:40px;
+    padding:5px;
+}
+.imageh .img-box .img-item{
+    position:relative;
+    width:100%;
+    height:100%;
+    /* background: #eba5f6; */
+    border-radius: 50%;
+    display:flex;
+    justify-content:center;
+    overflow:hidden;
+}
+.imageh .img-box .img-item img{
+    width:400px;
+    height:400px;
+    object-fit:cover;
+}
+
+
+.DSA {                      /* styling in attaching pdf statement */
+    display:inline-flex;
+    font-weight: 400;
+    font-size:20px;
+}
+.DSA a{
+    border:2px solid aqua;
+    border-radius:50%;
+    margin-left: 40px;
+    color:#f2866a;
+    padding:5px;
+    margin-bottom:20px;
+}
+.DSA a:hover{
+    background:transparent;
+    box-shadow:0 0 8px #5debdf;
+    background-color: #082831;
+}
+

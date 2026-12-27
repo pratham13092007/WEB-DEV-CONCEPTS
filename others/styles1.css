@@ -1,0 +1,33 @@
+/* Basic styling for the table element */
+table {
+    width: 80%; /* Table takes up 80% of its container width */
+    border-collapse: collapse; /* This is crucial: removes space between borders */
+    margin: 20px auto; /* Centers the table and adds vertical space */
+    font-family: Arial, sans-serif;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+}
+
+/* Styling for table header and data cells */
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd; /* Light separator line for rows */
+}
+
+/* Styling for table header (th) */
+th {
+    background-color: #4CAF50; /* Green background for the header */
+    color: white; /* White text color */
+    text-transform: uppercase; /* Uppercase text */
+}
+
+/* Zebra-striping effect for table body rows (tr) */
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2; /* Light gray background for even rows */
+}
+
+/* Hover effect on rows for better interactivity */
+tbody tr:hover {
+    background-color: #ddd; /* Darker background on hover */
+    cursor: pointer;
+}

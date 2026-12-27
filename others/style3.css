@@ -1,0 +1,59 @@
+body{
+            background-color: rgba(44, 101, 161, 0.377);
+        }
+        h1{
+            text-align: center;
+            text-overflow: ellipsis;
+            text-decoration: underline;
+        }
+        h4{
+            text-align:center;
+            background-color: antiquewhite;
+            height: 20px;
+        }
+        p{
+            text-align: center;
+        }
+        .container{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            gap: 30px;
+            margin-top:20px;
+        }
+        .info-box{
+            width:400px;
+            padding:15px;
+            border: 2px solid balck;
+            border-radius: 10px;
+            height:250px;
+            background-color: mistyrose;
+            border:solid black
+
+        }
+        .flex{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            margin-top:30px;
+            margin-left:2px;
+            background-color: thistle;
+            border:solid black 2px;
+            height: 100px;
+            width: 800px;
+        }
+        #box1{
+            background-color: aquamarine;
+            border:solid black;
+            height:100px;
+            width:100px;
+
+        }
+        #box2{
+            background-color: bisque;
+            border:solid black;
+            height:50px;
+            width:50px;
+            
+
+        }

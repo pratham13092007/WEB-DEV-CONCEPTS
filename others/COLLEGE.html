@@ -1,0 +1,53 @@
+<!DOCTYPE html> <!-- tell browser you are using html 5  --> 
+<html lang="en"> <!-- root of an html document -->
+<head>     <!--  metadata about the document -->
+        <!--information not displayed on the page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- responsive web design -->
+    <title>my first webpage</title> <!--- title of the document-->
+    <style>
+        /* .container{
+            display:flex;
+            flex-direction: row;
+            justify-content :space-around;
+            background-color: aqua;
+            border:1px solid black;
+        } */
+        .container{
+            display:grid;
+            grid-template-columns:auto auto;
+            grid-template-rows:auto auto auto;
+            gap :10px;
+            background-color: aqua;
+            border:1px solid black;
+        }
+
+        .container div{
+            background-color: antiquewhite;
+            border:1px solid black;
+ 
+        }
+
+        /* @keyframes AIML{
+            /* from{
+                top:0px;
+                background-color:bisque;
+            }
+            to {
+                top:200px
+
+            } */
+
+    </style>
+</head>
+<body>
+    <div class ="container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        
+    </div>
+
+</body>
+</html>

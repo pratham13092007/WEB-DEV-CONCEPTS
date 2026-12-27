@@ -1,0 +1,22 @@
+
+.main{
+    height : 400px;
+    width : 400px;
+    background-color: aliceblue;
+    border: 3px solid rgb(77, 163, 157);
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: gray;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 50px;
+    text-align: center;
+}
